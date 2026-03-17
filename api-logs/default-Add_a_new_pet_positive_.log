@@ -1,0 +1,3 @@
+{"ts":"2026-03-17T08:18:24.928Z","level":"INFO","message":"Starting: Add a new pet (positive)"}
+{"ts":"2026-03-17T08:18:24.934Z","level":"STEP","message":"POST /pet","meta":{"petId":1773735504934}}
+{"ts":"2026-03-17T08:18:26.319Z","level":"INFO","message":"Finished: Add a new pet (positive)","meta":{"status":"passed"}}

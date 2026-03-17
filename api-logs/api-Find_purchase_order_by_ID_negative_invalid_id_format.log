@@ -1,0 +1,6 @@
+{"ts":"2026-03-17T08:59:42.101Z","level":"INFO","message":"Starting: Find purchase order by ID (negative) - invalid id format"}
+{"ts":"2026-03-17T08:59:42.102Z","level":"STEP","message":"GET /store/order/{id} with invalid id","meta":{"orderId":"abc"}}
+{"ts":"2026-03-17T08:59:42.476Z","level":"INFO","message":"Finished: Find purchase order by ID (negative) - invalid id format","meta":{"status":"passed"}}
+{"ts":"2026-03-17T09:04:03.958Z","level":"INFO","message":"Starting: Find purchase order by ID (negative) - invalid id format"}
+{"ts":"2026-03-17T09:04:03.960Z","level":"STEP","message":"GET /store/order/{id} with invalid id","meta":{"orderId":"abc"}}
+{"ts":"2026-03-17T09:04:04.293Z","level":"INFO","message":"Finished: Find purchase order by ID (negative) - invalid id format","meta":{"status":"passed"}}

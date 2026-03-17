@@ -1,0 +1,5 @@
+{"ts":"2026-03-17T08:18:27.693Z","level":"INFO","message":"Starting: Delete a pet (positive) and verify not found"}
+{"ts":"2026-03-17T08:18:27.695Z","level":"STEP","message":"Create pet to delete","meta":{"petId":1773735507695}}
+{"ts":"2026-03-17T08:18:28.008Z","level":"STEP","message":"DELETE /pet/{id}","meta":{"petId":1773735507695}}
+{"ts":"2026-03-17T08:18:28.316Z","level":"STEP","message":"GET /pet/{id} after delete","meta":{"petId":1773735507695}}
+{"ts":"2026-03-17T08:18:28.623Z","level":"INFO","message":"Finished: Delete a pet (positive) and verify not found","meta":{"status":"passed"}}

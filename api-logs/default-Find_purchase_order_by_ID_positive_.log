@@ -1,0 +1,5 @@
+{"ts":"2026-03-17T08:18:29.984Z","level":"INFO","message":"Starting: Find purchase order by ID (positive)"}
+{"ts":"2026-03-17T08:18:29.985Z","level":"STEP","message":"Create pet for order lookup","meta":{"petId":1773735509985}}
+{"ts":"2026-03-17T08:18:30.293Z","level":"STEP","message":"Create order to fetch","meta":{"orderId":1773735510293}}
+{"ts":"2026-03-17T08:18:30.600Z","level":"STEP","message":"GET /store/order/{id}","meta":{"orderId":1773735510293}}
+{"ts":"2026-03-17T08:18:30.916Z","level":"INFO","message":"Finished: Find purchase order by ID (positive)","meta":{"status":"passed"}}

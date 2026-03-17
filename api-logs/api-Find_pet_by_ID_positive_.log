@@ -1,0 +1,8 @@
+{"ts":"2026-03-17T08:59:36.938Z","level":"INFO","message":"Starting: Find pet by ID (positive)"}
+{"ts":"2026-03-17T08:59:36.968Z","level":"STEP","message":"Create pet to fetch","meta":{"petId":1773737976968}}
+{"ts":"2026-03-17T08:59:37.269Z","level":"STEP","message":"GET /pet/{id}","meta":{"petId":1773737976968}}
+{"ts":"2026-03-17T08:59:37.568Z","level":"INFO","message":"Finished: Find pet by ID (positive)","meta":{"status":"passed"}}
+{"ts":"2026-03-17T09:03:57.881Z","level":"INFO","message":"Starting: Find pet by ID (positive)"}
+{"ts":"2026-03-17T09:03:57.882Z","level":"STEP","message":"Create pet to fetch","meta":{"petId":1773738237882}}
+{"ts":"2026-03-17T09:03:58.222Z","level":"STEP","message":"GET /pet/{id}","meta":{"petId":1773738237882}}
+{"ts":"2026-03-17T09:03:58.564Z","level":"INFO","message":"Finished: Find pet by ID (positive)","meta":{"status":"passed"}}

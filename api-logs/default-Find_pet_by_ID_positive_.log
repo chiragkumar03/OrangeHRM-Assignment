@@ -1,0 +1,4 @@
+{"ts":"2026-03-17T08:18:27.036Z","level":"INFO","message":"Starting: Find pet by ID (positive)"}
+{"ts":"2026-03-17T08:18:27.038Z","level":"STEP","message":"Create pet to fetch","meta":{"petId":1773735507038}}
+{"ts":"2026-03-17T08:18:27.350Z","level":"STEP","message":"GET /pet/{id}","meta":{"petId":1773735507038}}
+{"ts":"2026-03-17T08:18:27.666Z","level":"INFO","message":"Finished: Find pet by ID (positive)","meta":{"status":"passed"}}

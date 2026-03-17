@@ -1,0 +1,6 @@
+{"ts":"2026-03-17T08:18:30.941Z","level":"INFO","message":"Starting: Delete purchase order (positive) and verify not found"}
+{"ts":"2026-03-17T08:18:30.943Z","level":"STEP","message":"Create pet for delete order","meta":{"petId":1773735510943}}
+{"ts":"2026-03-17T08:18:31.251Z","level":"STEP","message":"Create order to delete","meta":{"orderId":1773735511251}}
+{"ts":"2026-03-17T08:18:31.558Z","level":"STEP","message":"DELETE /store/order/{id}","meta":{"orderId":1773735511251}}
+{"ts":"2026-03-17T08:18:31.865Z","level":"STEP","message":"GET /store/order/{id} after delete","meta":{"orderId":1773735511251}}
+{"ts":"2026-03-17T08:18:32.181Z","level":"INFO","message":"Finished: Delete purchase order (positive) and verify not found","meta":{"status":"passed"}}

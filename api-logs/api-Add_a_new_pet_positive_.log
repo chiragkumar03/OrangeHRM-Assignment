@@ -1,0 +1,6 @@
+{"ts":"2026-03-17T08:59:34.726Z","level":"INFO","message":"Starting: Add a new pet (positive)"}
+{"ts":"2026-03-17T08:59:34.733Z","level":"STEP","message":"POST /pet","meta":{"petId":1773737974733}}
+{"ts":"2026-03-17T08:59:36.248Z","level":"INFO","message":"Finished: Add a new pet (positive)","meta":{"status":"passed"}}
+{"ts":"2026-03-17T09:03:55.566Z","level":"INFO","message":"Starting: Add a new pet (positive)"}
+{"ts":"2026-03-17T09:03:55.572Z","level":"STEP","message":"POST /pet","meta":{"petId":1773738235572}}
+{"ts":"2026-03-17T09:03:57.117Z","level":"INFO","message":"Finished: Add a new pet (positive)","meta":{"status":"passed"}}

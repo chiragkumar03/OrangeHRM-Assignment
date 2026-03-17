@@ -1,0 +1,10 @@
+{"ts":"2026-03-17T08:59:39.872Z","level":"INFO","message":"Starting: Find purchase order by ID (positive)"}
+{"ts":"2026-03-17T08:59:39.873Z","level":"STEP","message":"Create pet for order lookup","meta":{"petId":1773737979873}}
+{"ts":"2026-03-17T08:59:40.181Z","level":"STEP","message":"Create order to fetch","meta":{"orderId":1773737980181}}
+{"ts":"2026-03-17T08:59:40.480Z","level":"STEP","message":"GET /store/order/{id}","meta":{"orderId":1773737980181}}
+{"ts":"2026-03-17T08:59:40.775Z","level":"INFO","message":"Finished: Find purchase order by ID (positive)","meta":{"status":"passed"}}
+{"ts":"2026-03-17T09:04:01.525Z","level":"INFO","message":"Starting: Find purchase order by ID (positive)"}
+{"ts":"2026-03-17T09:04:01.526Z","level":"STEP","message":"Create pet for order lookup","meta":{"petId":1773738241526}}
+{"ts":"2026-03-17T09:04:01.858Z","level":"STEP","message":"Create order to fetch","meta":{"orderId":1773738241858}}
+{"ts":"2026-03-17T09:04:02.192Z","level":"STEP","message":"GET /store/order/{id}","meta":{"orderId":1773738241858}}
+{"ts":"2026-03-17T09:04:02.533Z","level":"INFO","message":"Finished: Find purchase order by ID (positive)","meta":{"status":"passed"}}

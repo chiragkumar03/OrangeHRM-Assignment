@@ -1,0 +1,8 @@
+{"ts":"2026-03-17T08:59:36.299Z","level":"INFO","message":"Starting: Update an existing pet (positive)"}
+{"ts":"2026-03-17T08:59:36.300Z","level":"STEP","message":"Create pet to update","meta":{"petId":1773737976300}}
+{"ts":"2026-03-17T08:59:36.602Z","level":"STEP","message":"PUT /pet","meta":{"petId":1773737976300}}
+{"ts":"2026-03-17T08:59:36.902Z","level":"INFO","message":"Finished: Update an existing pet (positive)","meta":{"status":"passed"}}
+{"ts":"2026-03-17T09:03:57.166Z","level":"INFO","message":"Starting: Update an existing pet (positive)"}
+{"ts":"2026-03-17T09:03:57.168Z","level":"STEP","message":"Create pet to update","meta":{"petId":1773738237168}}
+{"ts":"2026-03-17T09:03:57.501Z","level":"STEP","message":"PUT /pet","meta":{"petId":1773738237168}}
+{"ts":"2026-03-17T09:03:57.835Z","level":"INFO","message":"Finished: Update an existing pet (positive)","meta":{"status":"passed"}}

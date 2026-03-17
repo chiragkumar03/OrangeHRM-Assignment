@@ -1,0 +1,3 @@
+{"ts":"2026-03-17T08:18:32.528Z","level":"INFO","message":"Starting: Find purchase order by ID (negative) - non-existent id"}
+{"ts":"2026-03-17T08:18:32.530Z","level":"STEP","message":"GET /store/order/{id} with missing id","meta":{"orderId":999999999999}}
+{"ts":"2026-03-17T08:18:32.837Z","level":"INFO","message":"Finished: Find purchase order by ID (negative) - non-existent id","meta":{"status":"passed"}}

@@ -1,0 +1,8 @@
+{"ts":"2026-03-17T08:59:39.248Z","level":"INFO","message":"Starting: Place an order for a pet (positive)"}
+{"ts":"2026-03-17T08:59:39.249Z","level":"STEP","message":"Create pet for order","meta":{"petId":1773737979249}}
+{"ts":"2026-03-17T08:59:39.549Z","level":"STEP","message":"POST /store/order","meta":{"orderId":1773737979549,"petId":1773737979249}}
+{"ts":"2026-03-17T08:59:39.846Z","level":"INFO","message":"Finished: Place an order for a pet (positive)","meta":{"status":"passed"}}
+{"ts":"2026-03-17T09:04:00.404Z","level":"INFO","message":"Starting: Place an order for a pet (positive)"}
+{"ts":"2026-03-17T09:04:00.406Z","level":"STEP","message":"Create pet for order","meta":{"petId":1773738240406}}
+{"ts":"2026-03-17T09:04:00.739Z","level":"STEP","message":"POST /store/order","meta":{"orderId":1773738240739,"petId":1773738240406}}
+{"ts":"2026-03-17T09:04:01.496Z","level":"INFO","message":"Finished: Place an order for a pet (positive)","meta":{"status":"passed"}}

@@ -1,0 +1,4 @@
+{"ts":"2026-03-17T08:18:29.331Z","level":"INFO","message":"Starting: Place an order for a pet (positive)"}
+{"ts":"2026-03-17T08:18:29.333Z","level":"STEP","message":"Create pet for order","meta":{"petId":1773735509333}}
+{"ts":"2026-03-17T08:18:29.642Z","level":"STEP","message":"POST /store/order","meta":{"orderId":1773735509642,"petId":1773735509333}}
+{"ts":"2026-03-17T08:18:29.957Z","level":"INFO","message":"Finished: Place an order for a pet (positive)","meta":{"status":"passed"}}

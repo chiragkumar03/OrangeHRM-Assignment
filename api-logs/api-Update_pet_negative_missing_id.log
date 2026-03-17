@@ -1,0 +1,6 @@
+{"ts":"2026-03-17T08:59:38.925Z","level":"INFO","message":"Starting: Update pet (negative) - missing id"}
+{"ts":"2026-03-17T08:59:38.927Z","level":"STEP","message":"PUT /pet without id"}
+{"ts":"2026-03-17T08:59:39.220Z","level":"INFO","message":"Finished: Update pet (negative) - missing id","meta":{"status":"passed"}}
+{"ts":"2026-03-17T09:04:00.026Z","level":"INFO","message":"Starting: Update pet (negative) - missing id"}
+{"ts":"2026-03-17T09:04:00.028Z","level":"STEP","message":"PUT /pet without id"}
+{"ts":"2026-03-17T09:04:00.367Z","level":"INFO","message":"Finished: Update pet (negative) - missing id","meta":{"status":"passed"}}

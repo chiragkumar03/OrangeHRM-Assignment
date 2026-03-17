@@ -1,0 +1,6 @@
+{"ts":"2026-03-17T08:59:42.506Z","level":"INFO","message":"Starting: Find purchase order by ID (negative) - non-existent id"}
+{"ts":"2026-03-17T08:59:42.509Z","level":"STEP","message":"GET /store/order/{id} with missing id","meta":{"orderId":999999999999}}
+{"ts":"2026-03-17T08:59:42.885Z","level":"INFO","message":"Finished: Find purchase order by ID (negative) - non-existent id","meta":{"status":"passed"}}
+{"ts":"2026-03-17T09:04:04.338Z","level":"INFO","message":"Starting: Find purchase order by ID (negative) - non-existent id"}
+{"ts":"2026-03-17T09:04:04.340Z","level":"STEP","message":"GET /store/order/{id} with missing id","meta":{"orderId":999999999999}}
+{"ts":"2026-03-17T09:04:04.685Z","level":"INFO","message":"Finished: Find purchase order by ID (negative) - non-existent id","meta":{"status":"passed"}}

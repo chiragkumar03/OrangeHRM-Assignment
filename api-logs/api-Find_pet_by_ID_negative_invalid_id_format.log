@@ -1,0 +1,6 @@
+{"ts":"2026-03-17T08:59:38.606Z","level":"INFO","message":"Starting: Find pet by ID (negative) - invalid id format"}
+{"ts":"2026-03-17T08:59:38.608Z","level":"STEP","message":"GET /pet/{id} with invalid id","meta":{"petId":"not-a-number"}}
+{"ts":"2026-03-17T08:59:38.902Z","level":"INFO","message":"Finished: Find pet by ID (negative) - invalid id format","meta":{"status":"passed"}}
+{"ts":"2026-03-17T09:03:59.647Z","level":"INFO","message":"Starting: Find pet by ID (negative) - invalid id format"}
+{"ts":"2026-03-17T09:03:59.649Z","level":"STEP","message":"GET /pet/{id} with invalid id","meta":{"petId":"not-a-number"}}
+{"ts":"2026-03-17T09:03:59.986Z","level":"INFO","message":"Finished: Find pet by ID (negative) - invalid id format","meta":{"status":"passed"}}

@@ -1,0 +1,10 @@
+{"ts":"2026-03-17T08:59:37.602Z","level":"INFO","message":"Starting: Delete a pet (positive) and verify not found"}
+{"ts":"2026-03-17T08:59:37.603Z","level":"STEP","message":"Create pet to delete","meta":{"petId":1773737977603}}
+{"ts":"2026-03-17T08:59:37.976Z","level":"STEP","message":"DELETE /pet/{id}","meta":{"petId":1773737977603}}
+{"ts":"2026-03-17T08:59:38.284Z","level":"STEP","message":"GET /pet/{id} after delete","meta":{"petId":1773737977603}}
+{"ts":"2026-03-17T08:59:38.584Z","level":"INFO","message":"Finished: Delete a pet (positive) and verify not found","meta":{"status":"passed"}}
+{"ts":"2026-03-17T09:03:58.600Z","level":"INFO","message":"Starting: Delete a pet (positive) and verify not found"}
+{"ts":"2026-03-17T09:03:58.601Z","level":"STEP","message":"Create pet to delete","meta":{"petId":1773738238601}}
+{"ts":"2026-03-17T09:03:58.938Z","level":"STEP","message":"DELETE /pet/{id}","meta":{"petId":1773738238601}}
+{"ts":"2026-03-17T09:03:59.272Z","level":"STEP","message":"GET /pet/{id} after delete","meta":{"petId":1773738238601}}
+{"ts":"2026-03-17T09:03:59.607Z","level":"INFO","message":"Finished: Delete a pet (positive) and verify not found","meta":{"status":"passed"}}
