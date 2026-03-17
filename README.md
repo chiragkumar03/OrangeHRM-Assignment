@@ -10,7 +10,6 @@ This project uses Playwright Test with its built-in API client to test the Swagg
 ## Setup
 
 ```bash
-cd "C:\Users\chira\OneDrive\Desktop\Assignment"
 npm install
 ```
 
