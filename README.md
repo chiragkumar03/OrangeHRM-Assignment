@@ -14,6 +14,12 @@ cd "C:\Users\chira\OneDrive\Desktop\Assignment"
 npm install
 ```
 
+## Run UI tests
+
+```bash
+npm run test:ui
+```
+
 ## Run API tests
 
 ```bash
@@ -23,6 +29,5 @@ npm run test:api
 ## Reports
 
 - **HTML report**: run `npm run report` after a test run
-- **JUnit report**: `pw-output/junit.xml`
 - **Logs**: `api-logs/*.log`
 
