@@ -13,6 +13,12 @@ This project uses Playwright Test with its built-in API client to test the Swagg
 npm install
 ```
 
+## Run All tests once
+
+```bash
+npx playwright test
+```
+
 ## Run UI tests
 
 ```bash
