@@ -1,6 +1,6 @@
-# Playwright API Automation Framework (Swagger PetStore)
+# Playwright Test Automation Framework (UI – OrangeHRM | API – Swagger PetStore)
 
-This project uses Playwright Test with its built-in API client to test the Swagger PetStore API.
+This project uses Playwright Test to build a robust automation framework for both UI (OrangeHRM) and API (Swagger PetStore) testing, ensuring end-to-end validation, reliability, and reporting.
 
 ## Prerequisites
 
